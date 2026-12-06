@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Toxic Comment Masker",
+  "version": "1.0",
+  "description": "Real-time toxic comment detection and dynamic masking",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*",
+        "file://*/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ]
+}
