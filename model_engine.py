@@ -2,7 +2,7 @@ import torch
 from transformers import AutoModelForSequenceClassification, AutoTokenizer, XLMRobertaTokenizer
 
 class ToxicMaskingEngine:
-    def __init__(self, model_path="./fine_tuned_multilingual_model", threshold=0.5):
+    def __init__(self, model_path="sindhya-arun/fine-tuned-multilingual-model", threshold=0.5):
         self.threshold = threshold
         
         # Load tokenizer safely
